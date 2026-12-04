@@ -233,6 +233,8 @@ struct UsageMenuView: View {
                 if let note = store.launchAtLoginNote {
                     hint(note)
                 }
+                Toggle("Hide when screen sharing", isOn: $store.hideWhenScreenSharing)
+                    .help("Automatically hides the menu bar item and history window while your screen is being shared or recorded.")
             }
             settingsGroup("Projection") {
                 Toggle("Exclude weekends and holidays", isOn: $store.projectBusinessDaysOnly)
